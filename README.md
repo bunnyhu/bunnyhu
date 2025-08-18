@@ -13,4 +13,4 @@ ATM I'm working as a full-stack developer on web (frontend and backend), Windows
 - New frontend and backend frameworks, plus cloud technologies  
 - Electronics engineering
 
-### This profile is for my public hobby projects, not my works.
+### 💡 This profile is for my hobby projects, not my works.
