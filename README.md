@@ -12,3 +12,5 @@ ATM I'm working as a full-stack developer on web (frontend and backend), Windows
 - Embedded systems like the Garmin SDK  
 - New frontend and backend frameworks, plus cloud technologies  
 - Electronics engineering
+
+### This profile is for my public hobby projects, not my works.
