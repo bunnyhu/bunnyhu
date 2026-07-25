@@ -10,7 +10,7 @@ ATM I'm working as a full-stack developer on web (frontend and backend), Windows
 ### 🔬 Always learning
 - AI and Python possibilities  
 - Embedded systems like the Garmin SDK  
-- New frontend and backend frameworks, plus cloud technologies  
+- New frontend and backend frameworks, cloud technologies  
 - Electronics engineering
 
 ### 💡 This profile is for my hobby projects, not my works.
